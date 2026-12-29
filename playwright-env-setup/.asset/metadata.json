@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "registry": "https://ai-asset.semi-tech.com",
+  "namespace": "semi",
+  "slug": "playwright-env-setup",
+  "version": "1.0.1+20261225",
+  "versionId": 183,
+  "fingerprint": "sha256:177de72244f5b71d3fc568c35847623ef90c7d4333b26c73aaf5ae746e12c11a",
+  "files": {
+    "SKILL.md": "5568cd2365b2a2e0fdad87835956a633d39790be66e2de3590e66ff83a5ba353",
+    "agents/openai.yaml": "9d99c05a0928526553396cc3eecf5397da20d55516ae5d4b23b86e32949bf298",
+    "scripts/smoke.cjs": "1f4083dc493d5dff3d50bef94f9f9eac2b038b0cf22d8a180027879c27ebfc63"
+  },
+  "source": "ai-asset",
+  "agent": "claude-code",
+  "installedAt": "2026-12-28T05:17:56.497Z"
+}

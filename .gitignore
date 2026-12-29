@@ -1,0 +1,8 @@
+# Symlink into ~/.cc-switch, not portable
+playwright
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+node_modules/
+screenshots/

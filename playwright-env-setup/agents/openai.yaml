@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playwright 网页测试"
+  short_description: "识别项目测试环境，运行页面冒烟或业务用例，并生成报告和截图"
+  default_prompt: "使用 $playwright-env-setup 检查当前项目的测试环境，执行登录页冒烟测试并生成报告和截图。"
