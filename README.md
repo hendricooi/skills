@@ -28,6 +28,7 @@ git add -A && git commit -m "Update skills" && git push   # publish local change
 | `layout-check` | Finds clipped, overflowing or overlapping UI at common screen sizes with Playwright and saves a screenshot per viewport. Run from a project root: `node ~/.claude/skills/layout-check/check-overflow.mjs`. Needs Playwright in that project. |
 | `playwright-env-setup` | Sets up a Playwright test environment for a web project and runs smoke, front/back-end integration and regression cases from Excel or Markdown. |
 | `commit-messages` | Conventional Commits style commit messages. |
+| `find-skills` | Helps discover and install agent skills when a request needs a new capability. Uses `npx skills` (needs Node 22+). |
 
 ### Engineering workflow
 
@@ -114,11 +115,6 @@ Require the [Firecrawl CLI](https://firecrawl.dev) and an API key.
 | `firecrawl-dashboard-reporting`, `firecrawl-monitor`, `firecrawl-competitive-intel` | Read dashboards, watch pages for changes, track competitors. |
 | `firecrawl-lead-gen`, `firecrawl-lead-research`, `firecrawl-business-contacts`, `firecrawl-company-directories` | Prospects, enrichment, published contacts, company lists. |
 | `firecrawl-job-postings`, `firecrawl-shop`, `firecrawl-fantasy-sports` | Job search, product research, fantasy sports decisions. |
-
-## Not included
-
-- `playwright` is a local symlink into `~/.cc-switch` and is git-ignored.
-- Go skills from the upstream collection were left out on purpose.
 
 ## Sources and licenses
 
