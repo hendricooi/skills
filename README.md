@@ -118,7 +118,7 @@ Require the [Firecrawl CLI](https://firecrawl.dev) and an API key.
 
 ## Sources and licenses
 
-Most third-party skills are copied unchanged from these repos, via [kychongdev/skills](https://github.com/kychongdev/skills):
+Most third-party skills are copied unchanged from these repos:
 
 - [mattpocock/skills](https://github.com/mattpocock/skills): engineering workflow skills (MIT)
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop): `antislop*` (MIT)
